@@ -13,7 +13,7 @@ Versión de prueba para Windows de **Stonehowl**: aventura de acción para 1 a 4
 Por ser versión de prueba, al abrir el juego tienes monedas para comprar todas las armas y objetos.
 
 ## Jugar con amigos
-- **Por Steam:** todos con Steam abierto y el juego abierto, y tienen que ser amigos en Steam. Uno entra a **Con amigos → Hacer una sala para mis amigos** e invita o pasa el código; los demás entran a **Con amigos** y aceptan o escriben el código. Steam va a decir que juegan "Spacewar": es el identificador de pruebas.
+- **Por Steam:** todos con Steam abierto y el juego abierto, y tienen que ser amigos en Steam. Uno entra a **Con amigos → Hacer una sala para mis amigos** e invita o pasa el código; a los demás les sale el aviso en cualquier pantalla y tocan **Entrar** (F3, o Y en el control). Si el aviso no llega, entran a **Con amigos** y escriben el código. Steam va a decir que juegan "Spacewar": es el identificador de pruebas.
 - **En la misma casa, sin Steam:** **Con amigos → Hacer una sala en la red de mi casa**, y los demás escriben la dirección que sale.
 - **En la misma computadora:** con la partida empezada, la segunda persona aprieta Select en su control (o F2).
 
