@@ -2,9 +2,9 @@
 
 ![Stonehowl](portada.jpg)
 
-Versión de prueba para Windows de **Stonehowl**: aventura de acción para 1 a 4 personas. Cuatro personajes rompen hordas de estatuas y, con su poder especial, sueltan una bestia de energía. Trae el primer nivel con su jefe; el mapa cambia en cada partida.
+Versión de prueba para Windows de **Stonehowl**: aventura de acción para 1 a 4 personas. Cuatro personajes rompen hordas de estatuas y, con su poder especial, sueltan una bestia de energía. Trae el juego completo: quince niveles en cinco capítulos, seis jefes y una última pelea; el mapa cambia en cada partida.
 
-**[Descargar la última versión](https://github.com/Black-Vikings/stonehowl-descargas/releases/latest/download/STONEHOWL.zip)** (276 MB, Windows 10 u 11 de 64 bits)
+**[Descargar la última versión](https://github.com/Black-Vikings/stonehowl-descargas/releases/latest/download/STONEHOWL.zip)** (488 MB, Windows 10 u 11 de 64 bits)
 
 1. Descomprime la carpeta entera.
 2. Abre `Stonehowl.exe`. Todos necesitan la misma versión.
